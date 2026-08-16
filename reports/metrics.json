@@ -1,0 +1,29 @@
+{
+  "forecast_horizon_minutes": 60,
+  "model_comparison": {
+    "naive_persistence": {
+      "mae": 46.15,
+      "rmse": 100.76,
+      "mape_pct": 40.53
+    },
+    "xgboost": {
+      "mae": 50.6,
+      "rmse": 82.23,
+      "mape_pct": 58.81
+    },
+    "lstm": {
+      "mae": 45.36,
+      "rmse": 82.39,
+      "mape_pct": 46.9
+    }
+  },
+  "rv_control_variable_rank": [
+    26,
+    27
+  ],
+  "n_features_xgboost": 28,
+  "xgboost_best_iteration": 74,
+  "lstm_epochs_trained": 20,
+  "lookback_steps": 24,
+  "test_fraction": 0.2
+}
